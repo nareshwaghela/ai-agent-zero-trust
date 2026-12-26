@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "iterations": 100,
+  "warmup": 10,
+  "mean_ms": 15.782,
+  "p50_ms": 13.03,
+  "p95_ms": 34.775,
+  "p99_ms": 50.147,
+  "sequential_operations_per_second": 63.35
+}

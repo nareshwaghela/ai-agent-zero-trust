@@ -1,0 +1,8 @@
+keys/
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+benchmark-results.json
